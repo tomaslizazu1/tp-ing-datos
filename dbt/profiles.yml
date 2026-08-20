@@ -1,0 +1,10 @@
+# Perfil dbt del proyecto. En el entorno de la cátedra, DuckDB persiste en un
+# archivo dentro de la carpeta dbt/. La capa gold se materializa además en
+# PostgreSQL para el serving (ver notebook 6 / DAG de orquestación).
+bcra:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: warehouse.duckdb
+      threads: 2

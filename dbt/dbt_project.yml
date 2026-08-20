@@ -1,0 +1,13 @@
+name: 'bcra'
+version: '1.0.0'
+profile: 'bcra'
+model-paths: ["models"]
+seed-paths: ["seeds"]
+target-path: "target"
+clean-targets: ["target", "dbt_packages"]
+models:
+  bcra:
+    silver:
+      +materialized: view
+    gold:
+      +materialized: table

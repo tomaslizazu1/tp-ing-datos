@@ -1,0 +1,15 @@
+version: 2
+models:
+  - name: stg_series
+    description: "Serie temporal tipada y limpia por variable."
+    columns:
+      - name: id_variable
+        tests: [not_null]
+      - name: fecha
+        tests: [not_null]
+      - name: valor
+        tests: [not_null]
+  - name: stg_variables
+    columns:
+      - name: id_variable
+        tests: [not_null, unique]

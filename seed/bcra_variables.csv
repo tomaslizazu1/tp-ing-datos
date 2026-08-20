@@ -1,0 +1,7 @@
+idVariable,descripcion,categoria
+1,Reservas Internacionales del BCRA (millones de USD),Monetarias
+4,Tipo de Cambio Minorista ($ por USD),Monetarias
+5,Tipo de Cambio Mayorista ($ por USD),Monetarias
+6,Tasa BADLAR en pesos de bancos privados (% TNA),Monetarias
+15,Base monetaria - Total (millones de $),Monetarias
+27,Inflación mensual (variación en %),Monetarias
